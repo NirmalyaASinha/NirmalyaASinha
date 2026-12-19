@@ -1,145 +1,166 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="850" height="294" viewBox="0 0 850 294">
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="314" viewBox="0 0 850 314">
+  <text x="2" y="12" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="9.5" font-weight="700" fill="#34D399" letter-spacing="1.1">CORE SILICON &amp; EDA</text>
   
-    <g transform="translate(0.0, 0.0)">
-      <rect x="0.5" y="0.5" width="77" height="45" rx="8" fill="#0C1220" stroke="#1E293B" stroke-width="1"/>
-      <rect x="10" y="7" width="32" height="13" rx="4" fill="#10B981" fill-opacity="0.16"/>
-      <text x="26" y="16.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="8" font-weight="700" fill="#10B981">RTL</text>
-      <text x="10" y="36" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.2" font-weight="600" fill="#F8FAFC">Verilog</text>
+    <g transform="translate(0.0, 20)">
+      <rect x="0.6" y="0.6" width="96.3" height="50.8" rx="9" fill="#0C1220" stroke="#10B981" stroke-opacity="0.48" stroke-width="1.15"/>
+      <rect x="10" y="1" width="38" height="2.4" rx="1.2" fill="#10B981">
+        <animate attributeName="opacity" values="0.45;1;0.45" dur="3.0s" begin="0.00s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="10" y="10" width="36" height="14" rx="4" fill="#10B981" fill-opacity="0.16"/>
+      <text x="28" y="20" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="8.0" font-weight="700" fill="#10B981">RTL</text>
+      <circle cx="85.5" cy="17" r="2.2" fill="#10B981">
+        <animate attributeName="opacity" values="0.3;1;0.3" dur="2.6s" begin="0.00s" repeatCount="indefinite"/>
+      </circle>
+      <text x="10" y="40" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.8" font-weight="700" fill="#F8FAFC">Verilog</text>
     </g>
-    <g transform="translate(85.7, 0.0)">
-      <rect x="0.5" y="0.5" width="77" height="45" rx="8" fill="#0C1220" stroke="#1E293B" stroke-width="1"/>
-      <rect x="10" y="7" width="32" height="13" rx="4" fill="#34D399" fill-opacity="0.16"/>
-      <text x="26" y="16.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="8" font-weight="700" fill="#34D399">SV</text>
-      <text x="10" y="36" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.2" font-weight="600" fill="#F8FAFC">SystemVerilog</text>
+    <g transform="translate(107.5, 20)">
+      <rect x="0.6" y="0.6" width="96.3" height="50.8" rx="9" fill="#0C1220" stroke="#34D399" stroke-opacity="0.48" stroke-width="1.15"/>
+      <rect x="10" y="1" width="38" height="2.4" rx="1.2" fill="#34D399">
+        <animate attributeName="opacity" values="0.45;1;0.45" dur="3.0s" begin="0.35s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="10" y="10" width="36" height="14" rx="4" fill="#34D399" fill-opacity="0.16"/>
+      <text x="28" y="20" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="8.0" font-weight="700" fill="#34D399">SV</text>
+      <circle cx="85.5" cy="17" r="2.2" fill="#34D399">
+        <animate attributeName="opacity" values="0.3;1;0.3" dur="2.6s" begin="0.35s" repeatCount="indefinite"/>
+      </circle>
+      <text x="10" y="40" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.8" font-weight="700" fill="#F8FAFC">SystemVerilog</text>
     </g>
-    <g transform="translate(171.4, 0.0)">
-      <rect x="0.5" y="0.5" width="77" height="45" rx="8" fill="#0C1220" stroke="#1E293B" stroke-width="1"/>
-      <rect x="10" y="7" width="32" height="13" rx="4" fill="#06B6D4" fill-opacity="0.16"/>
-      <text x="26" y="16.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="8" font-weight="700" fill="#06B6D4">RV32I</text>
-      <text x="10" y="36" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.2" font-weight="600" fill="#F8FAFC">RISC-V</text>
+    <g transform="translate(215.0, 20)">
+      <rect x="0.6" y="0.6" width="96.3" height="50.8" rx="9" fill="#0C1220" stroke="#06B6D4" stroke-opacity="0.48" stroke-width="1.15"/>
+      <rect x="10" y="1" width="38" height="2.4" rx="1.2" fill="#06B6D4">
+        <animate attributeName="opacity" values="0.45;1;0.45" dur="3.0s" begin="0.70s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="10" y="10" width="36" height="14" rx="4" fill="#06B6D4" fill-opacity="0.16"/>
+      <text x="28" y="20" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="8.0" font-weight="700" fill="#06B6D4">RV32I</text>
+      <circle cx="85.5" cy="17" r="2.2" fill="#06B6D4">
+        <animate attributeName="opacity" values="0.3;1;0.3" dur="2.6s" begin="0.70s" repeatCount="indefinite"/>
+      </circle>
+      <text x="10" y="40" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.8" font-weight="700" fill="#F8FAFC">RISC-V</text>
     </g>
-    <g transform="translate(257.1, 0.0)">
-      <rect x="0.5" y="0.5" width="77" height="45" rx="8" fill="#0C1220" stroke="#1E293B" stroke-width="1"/>
-      <rect x="10" y="7" width="32" height="13" rx="4" fill="#10B981" fill-opacity="0.16"/>
-      <text x="26" y="16.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="8" font-weight="700" fill="#10B981">GDSII</text>
-      <text x="10" y="36" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.2" font-weight="600" fill="#F8FAFC">OpenLane</text>
+    <g transform="translate(322.5, 20)">
+      <rect x="0.6" y="0.6" width="96.3" height="50.8" rx="9" fill="#0C1220" stroke="#10B981" stroke-opacity="0.48" stroke-width="1.15"/>
+      <rect x="10" y="1" width="38" height="2.4" rx="1.2" fill="#10B981">
+        <animate attributeName="opacity" values="0.45;1;0.45" dur="3.0s" begin="1.05s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="10" y="10" width="36" height="14" rx="4" fill="#10B981" fill-opacity="0.16"/>
+      <text x="28" y="20" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="8.0" font-weight="700" fill="#10B981">GDSII</text>
+      <circle cx="85.5" cy="17" r="2.2" fill="#10B981">
+        <animate attributeName="opacity" values="0.3;1;0.3" dur="2.6s" begin="1.05s" repeatCount="indefinite"/>
+      </circle>
+      <text x="10" y="40" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.8" font-weight="700" fill="#F8FAFC">OpenLane</text>
     </g>
-    <g transform="translate(342.8, 0.0)">
-      <rect x="0.5" y="0.5" width="77" height="45" rx="8" fill="#0C1220" stroke="#1E293B" stroke-width="1"/>
-      <rect x="10" y="7" width="32" height="13" rx="4" fill="#22D3EE" fill-opacity="0.16"/>
-      <text x="26" y="16.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="8" font-weight="700" fill="#22D3EE">SYNTH</text>
-      <text x="10" y="36" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.2" font-weight="600" fill="#F8FAFC">Yosys</text>
+    <g transform="translate(430.0, 20)">
+      <rect x="0.6" y="0.6" width="96.3" height="50.8" rx="9" fill="#0C1220" stroke="#22D3EE" stroke-opacity="0.48" stroke-width="1.15"/>
+      <rect x="10" y="1" width="38" height="2.4" rx="1.2" fill="#22D3EE">
+        <animate attributeName="opacity" values="0.45;1;0.45" dur="3.0s" begin="1.40s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="10" y="10" width="36" height="14" rx="4" fill="#22D3EE" fill-opacity="0.16"/>
+      <text x="28" y="20" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="8.0" font-weight="700" fill="#22D3EE">SYNTH</text>
+      <circle cx="85.5" cy="17" r="2.2" fill="#22D3EE">
+        <animate attributeName="opacity" values="0.3;1;0.3" dur="2.6s" begin="1.40s" repeatCount="indefinite"/>
+      </circle>
+      <text x="10" y="40" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.8" font-weight="700" fill="#F8FAFC">Yosys</text>
     </g>
-    <g transform="translate(428.5, 0.0)">
-      <rect x="0.5" y="0.5" width="77" height="45" rx="8" fill="#0C1220" stroke="#1E293B" stroke-width="1"/>
-      <rect x="10" y="7" width="32" height="13" rx="4" fill="#8B5CF6" fill-opacity="0.16"/>
-      <text x="26" y="16.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="8" font-weight="700" fill="#8B5CF6">P&amp;R</text>
-      <text x="10" y="36" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.2" font-weight="600" fill="#F8FAFC">OpenROAD</text>
+    <g transform="translate(537.5, 20)">
+      <rect x="0.6" y="0.6" width="96.3" height="50.8" rx="9" fill="#0C1220" stroke="#8B5CF6" stroke-opacity="0.48" stroke-width="1.15"/>
+      <rect x="10" y="1" width="38" height="2.4" rx="1.2" fill="#8B5CF6">
+        <animate attributeName="opacity" values="0.45;1;0.45" dur="3.0s" begin="1.75s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="10" y="10" width="36" height="14" rx="4" fill="#8B5CF6" fill-opacity="0.16"/>
+      <text x="28" y="20" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="8.0" font-weight="700" fill="#8B5CF6">P&amp;R</text>
+      <circle cx="85.5" cy="17" r="2.2" fill="#8B5CF6">
+        <animate attributeName="opacity" values="0.3;1;0.3" dur="2.6s" begin="1.75s" repeatCount="indefinite"/>
+      </circle>
+      <text x="10" y="40" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.8" font-weight="700" fill="#F8FAFC">OpenROAD</text>
     </g>
-    <g transform="translate(514.2, 0.0)">
-      <rect x="0.5" y="0.5" width="77" height="45" rx="8" fill="#0C1220" stroke="#1E293B" stroke-width="1"/>
-      <rect x="10" y="7" width="32" height="13" rx="4" fill="#F59E0B" fill-opacity="0.16"/>
-      <text x="26" y="16.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="8" font-weight="700" fill="#F59E0B">FPGA</text>
-      <text x="10" y="36" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.2" font-weight="600" fill="#F8FAFC">Quartus</text>
+    <g transform="translate(645.0, 20)">
+      <rect x="0.6" y="0.6" width="96.3" height="50.8" rx="9" fill="#0C1220" stroke="#F59E0B" stroke-opacity="0.48" stroke-width="1.15"/>
+      <rect x="10" y="1" width="38" height="2.4" rx="1.2" fill="#F59E0B">
+        <animate attributeName="opacity" values="0.45;1;0.45" dur="3.0s" begin="2.10s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="10" y="10" width="36" height="14" rx="4" fill="#F59E0B" fill-opacity="0.16"/>
+      <text x="28" y="20" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="8.0" font-weight="700" fill="#F59E0B">FPGA</text>
+      <circle cx="85.5" cy="17" r="2.2" fill="#F59E0B">
+        <animate attributeName="opacity" values="0.3;1;0.3" dur="2.6s" begin="2.10s" repeatCount="indefinite"/>
+      </circle>
+      <text x="10" y="40" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.8" font-weight="700" fill="#F8FAFC">Quartus</text>
     </g>
-    <g transform="translate(599.9, 0.0)">
-      <rect x="0.5" y="0.5" width="77" height="45" rx="8" fill="#0C1220" stroke="#1E293B" stroke-width="1"/>
-      <rect x="10" y="7" width="32" height="13" rx="4" fill="#F43F5E" fill-opacity="0.16"/>
-      <text x="26" y="16.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="8" font-weight="700" fill="#F43F5E">XIL</text>
-      <text x="10" y="36" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.2" font-weight="600" fill="#F8FAFC">Vivado</text>
+    <g transform="translate(752.5, 20)">
+      <rect x="0.6" y="0.6" width="96.3" height="50.8" rx="9" fill="#0C1220" stroke="#F43F5E" stroke-opacity="0.48" stroke-width="1.15"/>
+      <rect x="10" y="1" width="38" height="2.4" rx="1.2" fill="#F43F5E">
+        <animate attributeName="opacity" values="0.45;1;0.45" dur="3.0s" begin="2.45s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="10" y="10" width="36" height="14" rx="4" fill="#F43F5E" fill-opacity="0.16"/>
+      <text x="28" y="20" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="8.0" font-weight="700" fill="#F43F5E">XIL</text>
+      <circle cx="85.5" cy="17" r="2.2" fill="#F43F5E">
+        <animate attributeName="opacity" values="0.3;1;0.3" dur="2.6s" begin="2.45s" repeatCount="indefinite"/>
+      </circle>
+      <text x="10" y="40" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.8" font-weight="700" fill="#F8FAFC">Vivado</text>
     </g>
-    <g transform="translate(685.6, 0.0)">
-      <rect x="0.5" y="0.5" width="77" height="45" rx="8" fill="#0C1220" stroke="#1E293B" stroke-width="1"/>
-      <rect x="10" y="7" width="32" height="13" rx="4" fill="#06B6D4" fill-opacity="0.16"/>
-      <text x="26" y="16.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="8" font-weight="700" fill="#06B6D4">MCU</text>
-      <text x="10" y="36" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.2" font-weight="600" fill="#F8FAFC">C / C++</text>
-    </g>
-    <g transform="translate(771.3, 0.0)">
-      <rect x="0.5" y="0.5" width="77" height="45" rx="8" fill="#0C1220" stroke="#1E293B" stroke-width="1"/>
-      <rect x="10" y="7" width="32" height="13" rx="4" fill="#FBBF24" fill-opacity="0.16"/>
-      <text x="26" y="16.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="8" font-weight="700" fill="#FBBF24">PY3</text>
-      <text x="10" y="36" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.2" font-weight="600" fill="#F8FAFC">Python</text>
-    </g>
-    <g transform="translate(0.0, 55.0)">
-      <rect x="0.5" y="0.5" width="77" height="45" rx="8" fill="#0C1220" stroke="#1E293B" stroke-width="1"/>
-      <rect x="10" y="7" width="32" height="13" rx="4" fill="#38BDF8" fill-opacity="0.16"/>
-      <text x="26" y="16.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="8" font-weight="700" fill="#38BDF8">TS</text>
-      <text x="10" y="36" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.2" font-weight="600" fill="#F8FAFC">TypeScript</text>
-    </g>
-    <g transform="translate(85.7, 55.0)">
-      <rect x="0.5" y="0.5" width="77" height="45" rx="8" fill="#0C1220" stroke="#1E293B" stroke-width="1"/>
-      <rect x="10" y="7" width="32" height="13" rx="4" fill="#E2E8F0" fill-opacity="0.16"/>
-      <text x="26" y="16.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="8" font-weight="700" fill="#E2E8F0">WEB</text>
-      <text x="10" y="36" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.2" font-weight="600" fill="#F8FAFC">Next.js</text>
-    </g>
-    <g transform="translate(171.4, 55.0)">
-      <rect x="0.5" y="0.5" width="77" height="45" rx="8" fill="#0C1220" stroke="#1E293B" stroke-width="1"/>
-      <rect x="10" y="7" width="32" height="13" rx="4" fill="#10B981" fill-opacity="0.16"/>
-      <text x="26" y="16.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="8" font-weight="700" fill="#10B981">API</text>
-      <text x="10" y="36" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.2" font-weight="600" fill="#F8FAFC">FastAPI</text>
-    </g>
-    <g transform="translate(257.1, 55.0)">
-      <rect x="0.5" y="0.5" width="77" height="45" rx="8" fill="#0C1220" stroke="#1E293B" stroke-width="1"/>
-      <rect x="10" y="7" width="32" height="13" rx="4" fill="#F59E0B" fill-opacity="0.16"/>
-      <text x="26" y="16.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="8" font-weight="700" fill="#F59E0B">EDGE</text>
-      <text x="10" y="36" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.2" font-weight="600" fill="#F8FAFC">Cloudflare</text>
-    </g>
-    <g transform="translate(342.8, 55.0)">
-      <rect x="0.5" y="0.5" width="77" height="45" rx="8" fill="#0C1220" stroke="#1E293B" stroke-width="1"/>
-      <rect x="10" y="7" width="32" height="13" rx="4" fill="#FBBF24" fill-opacity="0.16"/>
-      <text x="26" y="16.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="8" font-weight="700" fill="#FBBF24">UBU</text>
-      <text x="10" y="36" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.2" font-weight="600" fill="#F8FAFC">Linux</text>
-    </g>
-    <g transform="translate(428.5, 55.0)">
-      <rect x="0.5" y="0.5" width="77" height="45" rx="8" fill="#0C1220" stroke="#1E293B" stroke-width="1"/>
-      <rect x="10" y="7" width="32" height="13" rx="4" fill="#A78BFA" fill-opacity="0.16"/>
-      <text x="26" y="16.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="8" font-weight="700" fill="#A78BFA">OCI</text>
-      <text x="10" y="36" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.2" font-weight="600" fill="#F8FAFC">Podman</text>
-    </g>
-    <g transform="translate(514.2, 55.0)">
-      <rect x="0.5" y="0.5" width="77" height="45" rx="8" fill="#0C1220" stroke="#1E293B" stroke-width="1"/>
-      <rect x="10" y="7" width="32" height="13" rx="4" fill="#38BDF8" fill-opacity="0.16"/>
-      <text x="26" y="16.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="8" font-weight="700" fill="#38BDF8">DEV</text>
-      <text x="10" y="36" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.2" font-weight="600" fill="#F8FAFC">Docker</text>
-    </g>
-    <g transform="translate(599.9, 55.0)">
-      <rect x="0.5" y="0.5" width="77" height="45" rx="8" fill="#0C1220" stroke="#1E293B" stroke-width="1"/>
-      <rect x="10" y="7" width="32" height="13" rx="4" fill="#F43F5E" fill-opacity="0.16"/>
-      <text x="26" y="16.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="8" font-weight="700" fill="#F43F5E">VCS</text>
-      <text x="10" y="36" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.2" font-weight="600" fill="#F8FAFC">Git</text>
-    </g>
-    <g transform="translate(685.6, 55.0)">
-      <rect x="0.5" y="0.5" width="77" height="45" rx="8" fill="#0C1220" stroke="#1E293B" stroke-width="1"/>
-      <rect x="10" y="7" width="32" height="13" rx="4" fill="#34D399" fill-opacity="0.16"/>
-      <text x="26" y="16.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="8" font-weight="700" fill="#34D399">TEX</text>
-      <text x="10" y="36" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.2" font-weight="600" fill="#F8FAFC">LaTeX</text>
-    </g>
-    <g transform="translate(771.3, 55.0)">
-      <rect x="0.5" y="0.5" width="77" height="45" rx="8" fill="#0C1220" stroke="#1E293B" stroke-width="1"/>
-      <rect x="10" y="7" width="32" height="13" rx="4" fill="#F43F5E" fill-opacity="0.16"/>
-      <text x="26" y="16.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="8" font-weight="700" fill="#F43F5E">CAD</text>
-      <text x="10" y="36" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.2" font-weight="600" fill="#F8FAFC">SolidWorks</text>
-    </g>
+  <text x="2" y="90" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="9.0" font-weight="700" fill="#64748B" letter-spacing="1.0">SYSTEMS, CLOUD &amp; WEB TOOLING</text>
   
-    <g transform="translate(0, 116)">
+    <rect x="0.0" y="98" width="67.5" height="24" rx="12" fill="#101829" stroke="#1E293B" stroke-width="1"/>
+    <circle cx="11.0" cy="110" r="2.4" fill="#06B6D4"/>
+    <text x="19.0" y="113.5" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="9.2" fill="#94A3B8">C / C++</text>
+    <rect x="74.7" y="98" width="62.0" height="24" rx="12" fill="#101829" stroke="#1E293B" stroke-width="1"/>
+    <circle cx="85.7" cy="110" r="2.4" fill="#FBBF24"/>
+    <text x="93.7" y="113.5" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="9.2" fill="#94A3B8">Python</text>
+    <rect x="143.9" y="98" width="67.5" height="24" rx="12" fill="#101829" stroke="#1E293B" stroke-width="1"/>
+    <circle cx="154.9" cy="110" r="2.4" fill="#10B981"/>
+    <text x="162.9" y="113.5" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="9.2" fill="#94A3B8">FastAPI</text>
+    <rect x="218.6" y="98" width="87.0" height="24" rx="12" fill="#101829" stroke="#1E293B" stroke-width="1"/>
+    <circle cx="229.6" cy="110" r="2.4" fill="#38BDF8"/>
+    <text x="237.6" y="113.5" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="9.2" fill="#94A3B8">TypeScript</text>
+    <rect x="312.8" y="98" width="67.5" height="24" rx="12" fill="#101829" stroke="#1E293B" stroke-width="1"/>
+    <circle cx="323.8" cy="110" r="2.4" fill="#E2E8F0"/>
+    <text x="331.8" y="113.5" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="9.2" fill="#94A3B8">Next.js</text>
+    <rect x="387.5" y="98" width="74.0" height="24" rx="12" fill="#101829" stroke="#1E293B" stroke-width="1"/>
+    <circle cx="398.5" cy="110" r="2.4" fill="#A78BFA"/>
+    <text x="406.5" y="113.5" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="9.2" fill="#94A3B8">Three.js</text>
+    <rect x="468.7" y="98" width="106.5" height="24" rx="12" fill="#101829" stroke="#1E293B" stroke-width="1"/>
+    <circle cx="479.7" cy="110" r="2.4" fill="#F59E0B"/>
+    <text x="487.7" y="113.5" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="9.2" fill="#94A3B8">Cloudflare D1</text>
+    <rect x="582.4" y="98" width="62.0" height="24" rx="12" fill="#101829" stroke="#1E293B" stroke-width="1"/>
+    <circle cx="593.4" cy="110" r="2.4" fill="#8B5CF6"/>
+    <text x="601.4" y="113.5" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="9.2" fill="#94A3B8">Podman</text>
+    <rect x="651.6" y="98" width="62.0" height="24" rx="12" fill="#101829" stroke="#1E293B" stroke-width="1"/>
+    <circle cx="662.6" cy="110" r="2.4" fill="#34D399"/>
+    <text x="670.6" y="113.5" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="9.2" fill="#94A3B8">Linux</text>
+    <rect x="720.8" y="98" width="106.5" height="24" rx="12" fill="#101829" stroke="#1E293B" stroke-width="1"/>
+    <circle cx="731.8" cy="110" r="2.4" fill="#F43F5E"/>
+    <text x="739.8" y="113.5" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="9.2" fill="#94A3B8">Typst / LaTeX</text>
+  
+    <g transform="translate(0, 136)">
       <rect x="0.75" y="0.75" width="272.5" height="128.5" rx="12" fill="#0C1220" stroke="#10B981" stroke-opacity="0.45" stroke-width="1.15"/>
-      <text x="15" y="25" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="10.5" font-weight="700" fill="#34D399" letter-spacing="0.6">01 · RTL &amp; SILICON</text>
+      <rect x="15" y="1" width="66" height="2.6" rx="1.3" fill="#34D399">
+        <animate attributeName="width" values="42;120;42" dur="4.2s" begin="0.0s" repeatCount="indefinite"/>
+      </rect>
+      <text x="15" y="25" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="10.4" font-weight="700" fill="#34D399" letter-spacing="0.6">01 · RTL &amp; SILICON</text>
       <line x1="15" y1="33" x2="259" y2="33" stroke="#1E293B" stroke-width="1"/>
       <circle cx="16" cy="44.5" r="2.2" fill="#34D399"/><text x="26" y="48" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#94A3B8">Verilog &amp; SystemVerilog RTL Design</text><circle cx="16" cy="65.5" r="2.2" fill="#34D399"/><text x="26" y="69" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#94A3B8">RV32I 5-Stage Pipelined Processor</text><circle cx="16" cy="86.5" r="2.2" fill="#34D399"/><text x="26" y="90" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#94A3B8">OpenLane · Yosys · OpenROAD · Sky130</text><circle cx="16" cy="107.5" r="2.2" fill="#34D399"/><text x="26" y="111" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#94A3B8">Quartus · Vivado · DE10-Standard FPGA</text>
     </g>
-    <g transform="translate(288, 116)">
+    <g transform="translate(288, 136)">
       <rect x="0.75" y="0.75" width="272.5" height="128.5" rx="12" fill="#0C1220" stroke="#06B6D4" stroke-opacity="0.45" stroke-width="1.15"/>
-      <text x="15" y="25" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="10.5" font-weight="700" fill="#22D3EE" letter-spacing="0.6">02 · EMBEDDED &amp; EDGE</text>
+      <rect x="15" y="1" width="66" height="2.6" rx="1.3" fill="#22D3EE">
+        <animate attributeName="width" values="42;120;42" dur="4.2s" begin="0.8s" repeatCount="indefinite"/>
+      </rect>
+      <text x="15" y="25" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="10.4" font-weight="700" fill="#22D3EE" letter-spacing="0.6">02 · EMBEDDED &amp; EDGE</text>
       <line x1="15" y1="33" x2="259" y2="33" stroke="#1E293B" stroke-width="1"/>
       <circle cx="16" cy="44.5" r="2.2" fill="#22D3EE"/><text x="26" y="48" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#94A3B8">Bare-Metal C / C++ · STM32 · ESP32</text><circle cx="16" cy="65.5" r="2.2" fill="#22D3EE"/><text x="26" y="69" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#94A3B8">UART · SPI · PWM · 8051 Control</text><circle cx="16" cy="86.5" r="2.2" fill="#22D3EE"/><text x="26" y="90" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#94A3B8">Lightweight Hardware Crypto (ASCON)</text><circle cx="16" cy="107.5" r="2.2" fill="#22D3EE"/><text x="26" y="111" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#94A3B8">Raspberry Pi · TFLite Edge Inference</text>
     </g>
-    <g transform="translate(576, 116)">
+    <g transform="translate(576, 136)">
       <rect x="0.75" y="0.75" width="272.5" height="128.5" rx="12" fill="#0C1220" stroke="#8B5CF6" stroke-opacity="0.45" stroke-width="1.15"/>
-      <text x="15" y="25" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="10.5" font-weight="700" fill="#A78BFA" letter-spacing="0.6">03 · CLOUD EDA &amp; FULL-STACK</text>
+      <rect x="15" y="1" width="66" height="2.6" rx="1.3" fill="#A78BFA">
+        <animate attributeName="width" values="42;120;42" dur="4.2s" begin="1.6s" repeatCount="indefinite"/>
+      </rect>
+      <text x="15" y="25" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="10.4" font-weight="700" fill="#A78BFA" letter-spacing="0.6">03 · CLOUD EDA &amp; FULL-STACK</text>
       <line x1="15" y1="33" x2="259" y2="33" stroke="#1E293B" stroke-width="1"/>
       <circle cx="16" cy="44.5" r="2.2" fill="#A78BFA"/><text x="26" y="48" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#94A3B8">Python · FastAPI · Rootless Podman</text><circle cx="16" cy="65.5" r="2.2" fill="#A78BFA"/><text x="26" y="69" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#94A3B8">TypeScript · Next.js · Three.js</text><circle cx="16" cy="86.5" r="2.2" fill="#A78BFA"/><text x="26" y="90" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#94A3B8">Cloudflare Workers · D1 · Caddy · PM2</text><circle cx="16" cy="107.5" r="2.2" fill="#A78BFA"/><text x="26" y="111" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#94A3B8">GitHub Actions CI/CD · LaTeX / Typst</text>
     </g>
-  <rect x="0.75" y="258" width="848.5" height="34" rx="10" fill="#101829" stroke="#1E293B" stroke-width="1"/>
-  <text x="16" y="279" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="10.5" font-weight="700" fill="#34D399">DAILY DRIVER</text>
-  <text x="122" y="279" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="10.5" fill="#94A3B8">Ubuntu Linux / WSL2  ·  VS Code  ·  Yosys &amp; OpenLane  ·  Quartus  ·  Next.js  ·  FastAPI  ·  Podman</text>
+  <rect x="0.75" y="278" width="848.5" height="34" rx="10" fill="#101829" stroke="#1E293B" stroke-width="1"/>
+  <circle cx="18" cy="295" r="3" fill="#34D399">
+    <animate attributeName="opacity" values="0.35;1;0.35" dur="2.1s" repeatCount="indefinite"/>
+  </circle>
+  <text x="28" y="299" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="10.3" font-weight="700" fill="#34D399">DAILY DRIVER</text>
+  <text x="128" y="299" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="10.3" fill="#94A3B8">Ubuntu Linux / WSL2  ·  VS Code  ·  Yosys &amp; OpenLane  ·  Quartus  ·  Next.js  ·  FastAPI  ·  Podman</text>
 </svg>

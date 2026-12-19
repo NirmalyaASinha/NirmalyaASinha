@@ -1,18 +1,46 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="850" height="292" viewBox="0 0 850 292">
-  <rect x="0.75" y="0.75" width="372.5" height="290.5" rx="12" fill="#0C1220" stroke="#06B6D4" stroke-opacity="0.45" stroke-width="1.2"/>
+  <defs>
+    <linearGradient id="radarSweepGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#34D399" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0.04"/>
+    </linearGradient>
+    <clipPath id="radarClip">
+      <circle cx="186" cy="162" r="76"/>
+    </clipPath>
+  </defs>
+
+  <rect x="0.75" y="0.75" width="372.5" height="290.5" rx="12" fill="#0C1220" stroke="#06B6D4" stroke-opacity="0.48" stroke-width="1.2"/>
   <text x="18" y="27" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="11" font-weight="700" fill="#22D3EE" letter-spacing="0.6">SILICON CAPABILITY RADAR</text>
   <line x1="18" y1="38" x2="355" y2="38" stroke="#1E293B" stroke-width="1"/>
   <polygon points="186.0,136.9 207.7,149.5 207.7,174.5 186.0,187.1 164.3,174.5 164.3,149.5" fill="none" stroke="#1E293B" stroke-width="1"/><polygon points="186.0,111.8 229.4,136.9 229.4,187.1 186.0,212.2 142.6,187.1 142.6,136.9" fill="none" stroke="#1E293B" stroke-width="1"/><polygon points="186.0,86.0 251.8,124.0 251.8,200.0 186.0,238.0 120.2,200.0 120.2,124.0" fill="none" stroke="#1E293B" stroke-width="1"/>
   <line x1="186" y1="162" x2="186.0" y2="86.0" stroke="#1E293B" stroke-width="1"/><line x1="186" y1="162" x2="251.8" y2="124.0" stroke="#1E293B" stroke-width="1"/><line x1="186" y1="162" x2="251.8" y2="200.0" stroke="#1E293B" stroke-width="1"/><line x1="186" y1="162" x2="186.0" y2="238.0" stroke="#1E293B" stroke-width="1"/><line x1="186" y1="162" x2="120.2" y2="200.0" stroke="#1E293B" stroke-width="1"/><line x1="186" y1="162" x2="120.2" y2="124.0" stroke="#1E293B" stroke-width="1"/>
-  <polygon points="186.0,90.6 243.9,128.6 246.6,197.0 186.0,227.4 130.7,193.9 133.3,131.6" fill="#10B981" fill-opacity="0.22" stroke="#34D399" stroke-width="2"/>
-  <circle cx="186.0" cy="90.6" r="3.8" fill="#22D3EE" stroke="#070B14" stroke-width="1.2"/><circle cx="243.9" cy="128.6" r="3.8" fill="#22D3EE" stroke="#070B14" stroke-width="1.2"/><circle cx="246.6" cy="197.0" r="3.8" fill="#22D3EE" stroke="#070B14" stroke-width="1.2"/><circle cx="186.0" cy="227.4" r="3.8" fill="#22D3EE" stroke="#070B14" stroke-width="1.2"/><circle cx="130.7" cy="193.9" r="3.8" fill="#22D3EE" stroke="#070B14" stroke-width="1.2"/><circle cx="133.3" cy="131.6" r="3.8" fill="#22D3EE" stroke="#070B14" stroke-width="1.2"/>
+
+  <!-- Rotating radar sweep sector -->
+  <g clip-path="url(#radarClip)">
+    <g>
+      <path d="M 186 162 L 186 86 A 76 76 0 0 1 244.2 113.1 Z" fill="url(#radarSweepGrad)"/>
+      <line x1="186" y1="162" x2="244.2" y2="113.1" stroke="#22D3EE" stroke-opacity="0.85" stroke-width="1.5"/>
+      <animateTransform attributeName="transform" type="rotate" from="0 186 162" to="360 186 162" dur="6s" repeatCount="indefinite"/>
+    </g>
+  </g>
+
+  <polygon points="186.0,90.6 243.9,128.6 246.6,197.0 186.0,227.4 130.7,193.9 133.3,131.6" fill="#10B981" fill-opacity="0.22" stroke="#34D399" stroke-width="2">
+    <animate attributeName="fill-opacity" values="0.16;0.30;0.16" dur="4s" repeatCount="indefinite"/>
+  </polygon>
+  <circle cx="186.0" cy="90.6" r="3.8" fill="none" stroke="#22D3EE" stroke-width="1.2"><animate attributeName="r" values="3.8;9;9" keyTimes="0;0.35;1" dur="6s" begin="0.0s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.9;0;0" keyTimes="0;0.35;1" dur="6s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="186.0" cy="90.6" r="3.8" fill="#22D3EE" stroke="#070B14" stroke-width="1.2"/><circle cx="243.9" cy="128.6" r="3.8" fill="none" stroke="#22D3EE" stroke-width="1.2"><animate attributeName="r" values="3.8;9;9" keyTimes="0;0.35;1" dur="6s" begin="1.0s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.9;0;0" keyTimes="0;0.35;1" dur="6s" begin="1.0s" repeatCount="indefinite"/></circle><circle cx="243.9" cy="128.6" r="3.8" fill="#22D3EE" stroke="#070B14" stroke-width="1.2"/><circle cx="246.6" cy="197.0" r="3.8" fill="none" stroke="#22D3EE" stroke-width="1.2"><animate attributeName="r" values="3.8;9;9" keyTimes="0;0.35;1" dur="6s" begin="2.0s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.9;0;0" keyTimes="0;0.35;1" dur="6s" begin="2.0s" repeatCount="indefinite"/></circle><circle cx="246.6" cy="197.0" r="3.8" fill="#22D3EE" stroke="#070B14" stroke-width="1.2"/><circle cx="186.0" cy="227.4" r="3.8" fill="none" stroke="#22D3EE" stroke-width="1.2"><animate attributeName="r" values="3.8;9;9" keyTimes="0;0.35;1" dur="6s" begin="3.0s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.9;0;0" keyTimes="0;0.35;1" dur="6s" begin="3.0s" repeatCount="indefinite"/></circle><circle cx="186.0" cy="227.4" r="3.8" fill="#22D3EE" stroke="#070B14" stroke-width="1.2"/><circle cx="130.7" cy="193.9" r="3.8" fill="none" stroke="#22D3EE" stroke-width="1.2"><animate attributeName="r" values="3.8;9;9" keyTimes="0;0.35;1" dur="6s" begin="4.0s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.9;0;0" keyTimes="0;0.35;1" dur="6s" begin="4.0s" repeatCount="indefinite"/></circle><circle cx="130.7" cy="193.9" r="3.8" fill="#22D3EE" stroke="#070B14" stroke-width="1.2"/><circle cx="133.3" cy="131.6" r="3.8" fill="none" stroke="#22D3EE" stroke-width="1.2"><animate attributeName="r" values="3.8;9;9" keyTimes="0;0.35;1" dur="6s" begin="5.0s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.9;0;0" keyTimes="0;0.35;1" dur="6s" begin="5.0s" repeatCount="indefinite"/></circle><circle cx="133.3" cy="131.6" r="3.8" fill="#22D3EE" stroke="#070B14" stroke-width="1.2"/>
   <text x="186.0" y="74.0" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="9" font-weight="700" fill="#94A3B8">RTL · VERILOG</text><text x="263.5" y="120.0" text-anchor="start" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="9" font-weight="700" fill="#94A3B8">FPGA · RISC-V</text><text x="263.5" y="212.0" text-anchor="start" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="9" font-weight="700" fill="#94A3B8">OPEN EDA</text><text x="186.0" y="258.0" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="9" font-weight="700" fill="#94A3B8">CLOUD FULL-STACK</text><text x="108.5" y="212.0" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="9" font-weight="700" fill="#94A3B8">EMBEDDED</text><text x="108.5" y="120.0" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="9" font-weight="700" fill="#94A3B8">EDGE AI</text>
 
+  <!-- Right Milestones Timeline -->
   <g transform="translate(388, 0)">
-    <rect x="0.75" y="0.75" width="461.5" height="290.5" rx="12" fill="#0C1220" stroke="#10B981" stroke-opacity="0.45" stroke-width="1.2"/>
+    <rect x="0.75" y="0.75" width="461.5" height="290.5" rx="12" fill="#0C1220" stroke="#10B981" stroke-opacity="0.48" stroke-width="1.2"/>
     <text x="18" y="27" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="11" font-weight="700" fill="#34D399" letter-spacing="0.6">ENGINEERING MILESTONES</text>
     <line x1="18" y1="38" x2="443" y2="38" stroke="#1E293B" stroke-width="1"/>
-    <line x1="24" y1="62" x2="24" y2="240" stroke="#1E293B" stroke-width="2"/>
+    <line x1="24" y1="62" x2="24" y2="238" stroke="#1E293B" stroke-width="2"/>
+    <!-- Animated traveling signal dot down the timeline spine -->
+    <circle cx="24" cy="62" r="3.4" fill="#34D399">
+      <animate attributeName="cy" values="62;238;238" keyTimes="0;0.75;1" dur="5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.08;0.75;1" dur="5s" repeatCount="indefinite"/>
+    </circle>
     
     <circle cx="24" cy="62" r="5" fill="#34D399" stroke="#0C1220" stroke-width="2"/>
     <text x="40" y="61" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="9.5" font-weight="700" fill="#34D399">2024</text>
@@ -30,6 +58,10 @@
     <text x="40" y="193" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="9.5" font-weight="700" fill="#FBBF24">2026 Q3</text>
     <text x="98" y="193" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#F8FAFC">Built RV32I Pipelined CPU (e-Yantra)</text>
     <text x="98" y="209" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.3" fill="#94A3B8">5-stage RISC-V + PRESENT-80 &amp; BFS (76.88/100)</text>
+    <circle cx="24" cy="238" r="5" fill="none" stroke="#F43F5E" stroke-width="1.4">
+      <animate attributeName="r" values="5;13;13" keyTimes="0;0.65;1" dur="2.1s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.9;0;0" keyTimes="0;0.65;1" dur="2.1s" repeatCount="indefinite"/>
+    </circle>
     <circle cx="24" cy="238" r="5" fill="#F43F5E" stroke="#0C1220" stroke-width="2"/>
     <text x="40" y="237" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="9.5" font-weight="700" fill="#F43F5E">2026 Q4</text>
     <text x="98" y="237" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#F8FAFC">Registered LearnVLSI MSME &amp; Launched Apply.</text>

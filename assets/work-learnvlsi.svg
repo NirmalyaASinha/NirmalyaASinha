@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="418" height="176" viewBox="0 0 418 176">
+  <defs>
+    <linearGradient id="bg-learnvlsi" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0C1220"/>
+      <stop offset="100%" stop-color="#0F182A"/>
+    </linearGradient>
+    <linearGradient id="sheen-learnvlsi" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.065"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="clip-learnvlsi">
+      <rect x="1" y="1" width="416" height="174" rx="13"/>
+    </clipPath>
+  </defs>
+  <style>
+    @keyframes gdsPulse { 0%, 100% { opacity: 0.35; } 50% { opacity: 1; } }
+    @keyframes stageSeq {
+      0%, 18% { fill-opacity: 0.35; stroke-opacity: 1; }
+      26%, 100% { fill-opacity: 0.08; stroke-opacity: 0.35; }
+    }
+    .gds-1 { animation: gdsPulse 2.4s ease-in-out 0s infinite; }
+    .gds-2 { animation: gdsPulse 2.4s ease-in-out 0.8s infinite; }
+    .gds-3 { animation: gdsPulse 2.4s ease-in-out 1.6s infinite; }
+    .pipe-1 { animation: stageSeq 3.5s ease-in-out 0s infinite; }
+    .pipe-2 { animation: stageSeq 3.5s ease-in-out 0.7s infinite; }
+    .pipe-3 { animation: stageSeq 3.5s ease-in-out 1.4s infinite; }
+    .pipe-4 { animation: stageSeq 3.5s ease-in-out 2.1s infinite; }
+    .pipe-5 { animation: stageSeq 3.5s ease-in-out 2.8s infinite; }
+  </style>
+
+  <rect x="0.75" y="0.75" width="416.5" height="174.5" rx="13" fill="url(#bg-learnvlsi)" stroke="#10B981" stroke-opacity="0.58" stroke-width="1.3"/>
+  <rect x="18" y="1" width="76" height="2.8" rx="1.4" fill="#34D399"/>
+
+  <!-- Diagonal sheen sweep -->
+  <g clip-path="url(#clip-learnvlsi)">
+    <rect x="-200" y="0" width="140" height="176" fill="url(#sheen-learnvlsi)" transform="skewX(-20)">
+      <animate attributeName="x" values="-220;560;560" keyTimes="0;0.24;1" dur="8.4s" begin="0s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <!-- Corner PCB trace with traveling data packet -->
+  <path d="M 342 14 L 384 14 L 404 34 L 404 68" fill="none" stroke="#10B981" stroke-opacity="0.32" stroke-width="1.2"/>
+  <circle cx="342" cy="14" r="2.2" fill="#34D399" fill-opacity="0.75"/>
+  <circle cx="404" cy="68" r="2.2" fill="#34D399" fill-opacity="0.75"/>
+  <circle r="2.6" fill="#34D399">
+    <animateMotion path="M 342 14 L 384 14 L 404 34 L 404 68" dur="2.9s" begin="0s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.85;1" dur="2.9s" begin="0s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Top Badge Pill -->
+  <rect x="18" y="15" width="152.0" height="20" rx="10" fill="#10B981" fill-opacity="0.14" stroke="#10B981" stroke-opacity="0.55" stroke-width="1"/>
+  <text x="94.0" y="28.3" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="8.6" font-weight="700" fill="#34D399" letter-spacing="0.55">FLAGSHIP · CLOUD EDA</text>
+
+  <!-- Bespoke Micro-Visual Emblem -->
+  
+  <g transform="translate(342, 26)">
+    <!-- Mini 3-layer GDSII stack -->
+    <polygon points="18,0 38,9 18,18 -2,9" fill="#8B5CF6" fill-opacity="0.4" stroke="#A78BFA" stroke-width="0.9" class="gds-3"/>
+    <polygon points="18,9 38,18 18,27 -2,18" fill="#06B6D4" fill-opacity="0.4" stroke="#22D3EE" stroke-width="0.9" class="gds-2"/>
+    <polygon points="18,18 38,27 18,36 -2,27" fill="#10B981" fill-opacity="0.45" stroke="#34D399" stroke-width="0.9" class="gds-1"/>
+  </g>
+
+  <!-- Title & Copy -->
+  <text x="18" y="61" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18.5" font-weight="800" fill="#F8FAFC" letter-spacing="-0.2">LearnVLSI / Vplay</text>
+  <text x="18" y="83" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.1" fill="#94A3B8">Browser-based 90-day Verilog arena &amp; 7-track</text>
+  <text x="18" y="100" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.1" fill="#94A3B8">OpenLane + Sky130 RTL-to-GDSII pipeline with layout viewer.</text>
+
+  <!-- Tech Tags -->
+  <rect x="18.0" y="114" width="60.8" height="20" rx="5" fill="#101829" stroke="#1E293B" stroke-width="1"/><text x="48.4" y="127.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="9.2" fill="#94A3B8">Verilog</text><rect x="85.8" y="114" width="67.2" height="20" rx="5" fill="#101829" stroke="#1E293B" stroke-width="1"/><text x="119.4" y="127.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="9.2" fill="#94A3B8">OpenLane</text><rect x="160.0" y="114" width="60.8" height="20" rx="5" fill="#101829" stroke="#1E293B" stroke-width="1"/><text x="190.4" y="127.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="9.2" fill="#94A3B8">Next.js</text><rect x="227.8" y="114" width="60.8" height="20" rx="5" fill="#101829" stroke="#1E293B" stroke-width="1"/><text x="258.2" y="127.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="9.2" fill="#94A3B8">FastAPI</text>
+
+  <!-- Footer Divider + Bottom Left Micro-Visual + CTA -->
+  <line x1="18" y1="143" x2="400" y2="143" stroke="#1E293B" stroke-width="0.9"/>
+  
+  <circle cx="24" cy="157.5" r="3.2" fill="none" stroke="#34D399" stroke-width="1.2">
+    <animate attributeName="r" values="3.2;8;8" keyTimes="0;0.65;1" dur="2.1s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.9;0;0" keyTimes="0;0.65;1" dur="2.1s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="24" cy="157.5" r="3" fill="#34D399"/>
+  <text x="34" y="161" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="9.2" fill="#94A3B8">CLOUD OPENLANE · 90-DAY ARENA</text>
+  <text x="400" y="161" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="10.2" font-weight="700" fill="#34D399">learnvlsi.in · LIVE ↗</text>
+</svg>
