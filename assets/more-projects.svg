@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="190" viewBox="0 0 850 190">
+  <text x="2" y="18" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="10.5" font-weight="700" fill="#64748B" letter-spacing="1.1">MORE SHIPPED PROJECTS · SILICON INDEX</text>
+  
+  <g transform="translate(0, 32)">
+    <rect x="0.75" y="0.75" width="272.5" height="70.5" rx="10" fill="#0C1220" stroke="#1E293B" stroke-width="1.1"/>
+    <rect x="0.75" y="14" width="3" height="44" rx="1.5" fill="#34D399"/>
+    <text x="14" y="26" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#F8FAFC">RescueVault</text>
+    <text x="262" y="25" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="9.2" fill="#34D399">C++ · Embedded</text>
+    <text x="14" y="49" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.6" fill="#94A3B8">Offline disaster communication &amp; mesh relay</text>
+  </g>
+  <g transform="translate(288, 32)">
+    <rect x="0.75" y="0.75" width="272.5" height="70.5" rx="10" fill="#0C1220" stroke="#1E293B" stroke-width="1.1"/>
+    <rect x="0.75" y="14" width="3" height="44" rx="1.5" fill="#22D3EE"/>
+    <text x="14" y="26" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#F8FAFC">ASCON Cipher</text>
+    <text x="262" y="25" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="9.2" fill="#22D3EE">Verilog · RTL</text>
+    <text x="14" y="49" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.6" fill="#94A3B8">Hardware-accelerated lightweight AEAD core</text>
+  </g>
+  <g transform="translate(576, 32)">
+    <rect x="0.75" y="0.75" width="272.5" height="70.5" rx="10" fill="#0C1220" stroke="#1E293B" stroke-width="1.1"/>
+    <rect x="0.75" y="14" width="3" height="44" rx="1.5" fill="#A78BFA"/>
+    <text x="14" y="26" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#F8FAFC">DROMAT Drone</text>
+    <text x="262" y="25" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="9.2" fill="#A78BFA">Python · Edge AI</text>
+    <text x="14" y="49" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.6" fill="#94A3B8">Autonomous AI disaster response drone</text>
+  </g>
+  <g transform="translate(0, 116)">
+    <rect x="0.75" y="0.75" width="272.5" height="70.5" rx="10" fill="#0C1220" stroke="#1E293B" stroke-width="1.1"/>
+    <rect x="0.75" y="14" width="3" height="44" rx="1.5" fill="#FBBF24"/>
+    <text x="14" y="26" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#F8FAFC">Inverted Pendulum</text>
+    <text x="262" y="25" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="9.2" fill="#FBBF24">Control · MCU</text>
+    <text x="14" y="49" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.6" fill="#94A3B8">Real-time closed-loop stabilization system</text>
+  </g>
+  <g transform="translate(288, 116)">
+    <rect x="0.75" y="0.75" width="272.5" height="70.5" rx="10" fill="#0C1220" stroke="#1E293B" stroke-width="1.1"/>
+    <rect x="0.75" y="14" width="3" height="44" rx="1.5" fill="#F43F5E"/>
+    <text x="14" y="26" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#F8FAFC">8051-Based EVM</text>
+    <text x="262" y="25" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="9.2" fill="#F43F5E">8051 · C / ASM</text>
+    <text x="14" y="49" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.6" fill="#94A3B8">Microcontroller electronic voting machine</text>
+  </g>
+  <g transform="translate(576, 116)">
+    <rect x="0.75" y="0.75" width="272.5" height="70.5" rx="10" fill="#0C1220" stroke="#1E293B" stroke-width="1.1"/>
+    <rect x="0.75" y="14" width="3" height="44" rx="1.5" fill="#38BDF8"/>
+    <text x="14" y="26" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#F8FAFC">SolidWorks CAD</text>
+    <text x="262" y="25" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="9.2" fill="#38BDF8">SolidWorks · CAD</text>
+    <text x="14" y="49" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.6" fill="#94A3B8">Mechanical &amp; enclosure design assemblies</text>
+  </g>
+</svg>

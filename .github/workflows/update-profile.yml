@@ -1,0 +1,59 @@
+name: Update Silicon Observatory Profile
+
+on:
+  schedule:
+    # Auto-sync every 6 hours
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - "scripts/generate_profile_svgs.py"
+      - ".github/workflows/update-profile.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  update-profile:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Regenerate live telemetry & profile SVGs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USERNAME: NirmalyaASinha
+        run: python3 scripts/generate_profile_svgs.py
+
+      - name: Generate 3D Isometric Contribution Terrain
+        uses: yoshi389111/github-profile-3d-contrib@0.7.1
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: NirmalyaASinha
+
+      - name: Generate Contribution Grid Snake (Dark)
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: NirmalyaASinha
+          outputs: |
+            assets/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=22D3EE&color_dots=#0C1220,#064E3B,#059669,#10B981,#34D399
+
+      - name: Commit & push updated SVGs
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/ profile-3d-contrib/
+          if git diff --staged --quiet; then
+            echo "No SVG changes to commit."
+          else
+            git commit -m "chore(telemetry): sync live profile SVGs, 3D terrain & snake [skip ci]"
+            git push
+          fi

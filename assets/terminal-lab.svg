@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="274" viewBox="0 0 850 274">
+  <rect x="0.75" y="0.75" width="438.5" height="272.5" rx="12" fill="#0C1220" stroke="#10B981" stroke-opacity="0.45" stroke-width="1.2"/>
+  <rect x="1.5" y="1.5" width="437" height="32" rx="11" fill="#0F172A"/>
+  <circle cx="18" cy="17.5" r="5" fill="#EF4444"/>
+  <circle cx="35" cy="17.5" r="5" fill="#F59E0B"/>
+  <circle cx="52" cy="17.5" r="5" fill="#10B981"/>
+  <text x="220" y="21" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="10.5" fill="#94A3B8">nirmalya@silicon: ~ (zsh)</text>
+
+  <text x="18" y="54" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="11" fill="#34D399">$ neofetch --vlsi</text>
+
+  <g font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="9.8" fill="#22D3EE">
+    <text x="18" y="78">   ┌──┬──┬──┐</text>
+    <text x="18" y="92"> ──┤  │  │  ├──</text>
+    <text x="18" y="106"> ──┤  SKY   ├──</text>
+    <text x="18" y="120"> ──┤  130   ├──</text>
+    <text x="18" y="134"> ──┤ RV32I  ├──</text>
+    <text x="18" y="148"> ──┤  │  │  ├──</text>
+    <text x="18" y="162">   └──┴──┴──┘</text>
+  </g>
+
+  <g font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="10.3">
+    <text x="148" y="78"><tspan fill="#34D399" font-weight="700">nirmalya</tspan><tspan fill="#94A3B8">@</tspan><tspan fill="#22D3EE" font-weight="700">learnvlsi.in</tspan></text>
+    <text x="148" y="93" fill="#64748B">─────────────────────────────</text>
+    <text x="148" y="110"><tspan fill="#34D399" font-weight="700">Degree:</tspan>  <tspan fill="#F8FAFC">B.Tech VLSI (SASET, RRU)</tspan></text>
+    <text x="148" y="128"><tspan fill="#34D399" font-weight="700">OS:</tspan>      <tspan fill="#F8FAFC">Ubuntu Linux / WSL2</tspan></text>
+    <text x="148" y="146"><tspan fill="#34D399" font-weight="700">EDA:</tspan>     <tspan fill="#F8FAFC">Yosys · OpenLane · Quartus</tspan></text>
+    <text x="148" y="164"><tspan fill="#34D399" font-weight="700">RTL:</tspan>     <tspan fill="#F8FAFC">Verilog · SystemVerilog</tspan></text>
+    <text x="148" y="182"><tspan fill="#34D399" font-weight="700">Stack:</tspan>   <tspan fill="#F8FAFC">Python · C++ · Next.js</tspan></text>
+    <text x="148" y="200"><tspan fill="#34D399" font-weight="700">Site:</tspan>    <tspan fill="#22D3EE">nirmalya.082005.xyz</tspan></text>
+  </g>
+
+  <rect x="18" y="226" width="22" height="12" rx="3" fill="#10B981"/>
+  <rect x="46" y="226" width="22" height="12" rx="3" fill="#06B6D4"/>
+  <rect x="74" y="226" width="22" height="12" rx="3" fill="#8B5CF6"/>
+  <rect x="102" y="226" width="22" height="12" rx="3" fill="#F59E0B"/>
+  <rect x="130" y="226" width="22" height="12" rx="3" fill="#F43F5E"/>
+  <text x="18" y="256" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="9.5" fill="#64748B">STATUS: BUILDING OPEN-SOURCE SILICON TOOLING</text>
+
+  <g transform="translate(454, 0)">
+    <rect x="0.75" y="0.75" width="395.5" height="272.5" rx="12" fill="#0C1220" stroke="#06B6D4" stroke-opacity="0.45" stroke-width="1.2"/>
+    <text x="16" y="28" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="11" font-weight="700" fill="#22D3EE" letter-spacing="0.6">ACTIVE BUILDS &amp; LAB LOG · 2026</text>
+    <line x1="16" y1="40" x2="379" y2="40" stroke="#1E293B" stroke-width="1"/>
+    
+    <g transform="translate(16, 58)">
+      <rect x="0" y="0" width="42" height="19" rx="5" fill="#34D399" fill-opacity="0.16" stroke="#34D399" stroke-opacity="0.5"/>
+      <text x="21" y="13" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="8.8" font-weight="700" fill="#34D399">LIVE</text>
+      <text x="52" y="13" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#F8FAFC">LearnVLSI &amp; Vplay</text>
+      <text x="52" y="29" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.3" fill="#94A3B8">Cloud OpenLane RTL-to-GDSII &amp; 90-day Verilog arena</text>
+    </g>
+    <g transform="translate(16, 99)">
+      <rect x="0" y="0" width="42" height="19" rx="5" fill="#A78BFA" fill-opacity="0.16" stroke="#A78BFA" stroke-opacity="0.5"/>
+      <text x="21" y="13" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="8.8" font-weight="700" fill="#A78BFA">UI</text>
+      <text x="52" y="13" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#F8FAFC">eSim Studio</text>
+      <text x="52" y="29" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.3" fill="#94A3B8">3D Breadboard (MB-102 + 74LS), K-Map &amp; FSM to SV</text>
+    </g>
+    <g transform="translate(16, 140)">
+      <rect x="0" y="0" width="42" height="19" rx="5" fill="#22D3EE" fill-opacity="0.16" stroke="#22D3EE" stroke-opacity="0.5"/>
+      <text x="21" y="13" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="8.8" font-weight="700" fill="#22D3EE">FPGA</text>
+      <text x="52" y="13" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#F8FAFC">e-Yantra Logic Quest</text>
+      <text x="52" y="29" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.3" fill="#94A3B8">RV32I Pipelined CPU + PRESENT-80 &amp; BFS (76.88/100)</text>
+    </g>
+    <g transform="translate(16, 181)">
+      <rect x="0" y="0" width="42" height="19" rx="5" fill="#FBBF24" fill-opacity="0.16" stroke="#FBBF24" stroke-opacity="0.5"/>
+      <text x="21" y="13" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="8.8" font-weight="700" fill="#FBBF24">SAAS</text>
+      <text x="52" y="13" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#F8FAFC">Apply. Platform</text>
+      <text x="52" y="29" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.3" fill="#94A3B8">Verified STEM discovery &amp; client-side Typst WASM CV</text>
+    </g>
+    <g transform="translate(16, 222)">
+      <rect x="0" y="0" width="42" height="19" rx="5" fill="#F43F5E" fill-opacity="0.16" stroke="#F43F5E" stroke-opacity="0.5"/>
+      <text x="21" y="13" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="8.8" font-weight="700" fill="#F43F5E">HW</text>
+      <text x="52" y="13" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#F8FAFC">DE10-Standard Port</text>
+      <text x="52" y="29" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.3" fill="#94A3B8">Cyclone V SX RV32I softcore + ARM HPS edge inference</text>
+    </g>
+  </g>
+</svg>
